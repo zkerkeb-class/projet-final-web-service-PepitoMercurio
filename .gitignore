@@ -1,0 +1,10 @@
+/back/node_modules
+/front/node_modules
+
+/back/.env
+/front/.env
+
+/back/dist
+/front/.next
+
+/front/next-env.d.ts
